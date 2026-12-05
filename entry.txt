@@ -1,0 +1,1 @@
+I was on time, but then I asked myself for a code review, rejected my own pull request, and spent the sprint fixing the feedback I wrote to myself.
